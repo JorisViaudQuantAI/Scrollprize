@@ -984,6 +984,16 @@ def screen_one_mesh(
     save_prob_u8: bool = False,
 ) -> dict:
     """Screen one mesh end-to-end with zero persistent CT retention."""
+    if save_prob_u8:
+        try:
+            from prob_map_export import PROB_MAPS_U8_METADATA, export_probability_maps_u8
+        except ModuleNotFoundError as exc:
+            if exc.name != "prob_map_export":
+                raise
+            raise RuntimeError(
+                "--save-prob-u8 requires prob_map_export.py beside the screener; "
+                "include it when packaging this runner"
+            ) from exc
     import onsheet_score
 
     mesh_tag = _mesh_dir_tag(mesh_source)
@@ -1138,21 +1148,11 @@ def screen_one_mesh(
             voxel_um,
         )
         prob_u8_artifacts = None
-        if save_prob_u8 and st_res is not None:
+        if save_prob_u8 and (st_res is not None or ahn_res is not None):
             ensure_outside_git_repo(mesh_out_dir)
-            prob_u8_artifacts = {}
-            for order in ("desc", "asc"):
-                if order in st_res:
-                    p_arr = np.asarray(st_res[order]["prob"], dtype=np.float32)
-                    v_arr = valid_ct & np.asarray(st_res[order]["valid"], dtype=bool)
-                    u8_arr = np.where(v_arr, np.clip(np.round(p_arr * 255.0), 0, 255), 0).astype(np.uint8)
-                    fname = f"studio_{order}_u8.png"
-                    Image.fromarray(u8_arr, mode="L").save(mesh_out_dir / fname, format="PNG")
-                    prob_u8_artifacts[f"studio_{order}_u8"] = fname
-            Image.fromarray((valid_ct.astype(np.uint8) * 255), mode="L").save(
-                mesh_out_dir / "valid_ct_mask.png", format="PNG"
+            prob_u8_artifacts = export_probability_maps_u8(
+                mesh_out_dir, valid_ct, studio=st_res, ahn=ahn_res
             )
-            prob_u8_artifacts["valid_ct_mask"] = "valid_ct_mask.png"
         visuals_sec = round(time.perf_counter() - t_vis, 2)
 
         del stack_lhw
@@ -1161,6 +1161,7 @@ def screen_one_mesh(
     artifacts_dict: dict[str, object] = {"montage": montage_file, "hotspots": hotspot_file}
     if prob_u8_artifacts is not None:
         artifacts_dict["prob_maps_u8"] = prob_u8_artifacts
+        artifacts_dict["prob_maps_u8_metadata"] = PROB_MAPS_U8_METADATA
 
     summary = {
         "scroll": scroll,
@@ -1235,7 +1236,7 @@ def build_arg_parser() -> argparse.ArgumentParser:
     ap.add_argument(
         "--save-prob-u8",
         action="store_true",
-        help="Persist compact uint8 prob maps and valid mask PNGs inside private output dir only",
+        help="Persist Studio/A-hn uint8 probability maps, per-order masks and CT mask in private output dir only",
     )
     return ap
 
