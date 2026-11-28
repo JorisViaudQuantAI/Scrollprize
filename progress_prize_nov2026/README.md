@@ -37,6 +37,8 @@ The review was blind: 60 windings were read and judged before the winner's locat
 | The spiral fitter's on-sheet check cannot tell the winding sense | PHerc. 0175A fitted in the wrong sense: 0.265 of vertices on a sheet against 0.203 for the control; right sense 0.269 against 0.201 | `results/wrong_sense_control_0175A/` |
 | A public atlas of fitted windings holds one winding in 20 | the PHerc. 0211 letters lie at least 46 voxels from any of its 90 meshes | `results/hindsight_0211/` |
 | Legible windows are sparse even on a scroll that reads | 3 of 149 windows of flattened windings and 1 of 12 GrowPatch windows judged as showing letters; all in the top 5 % by the stride-96 line finder | `REPORT.md`, section "Task P" |
+| Averaging several reads of one render: only flips and rotations are safe on known letters | PHerc. 0343 letters: the mean of 6 flipped/rotated reads keeps all 12 letter-size components (correlation 0.996 with the plain read); input enlarged 1.41× keeps 5, stack shifted 4 layers keeps 7 | `collab/claude-036.md`, section 1 |
+| Self-training on the model's own map recovers part of a degraded known text | PHerc. 0343 letters degraded to recall 0.37: held-out half back to 0.51 (average precision 0.80 → 0.88) after 64 updates; recommended control: the same labels shifted by half a line pitch | `collab/claude-036.md`, section 2 |
 
 ## 3. Tools
 
