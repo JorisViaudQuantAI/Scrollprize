@@ -1,0 +1,31 @@
+# Testing sheet identity before reading a Herculaneum scroll
+
+Methods draft · 28 November 2026 · Awarded-scroll controls
+
+On PHerc0846B, the released reader-v3 model recovered letters on a well-placed segment. On the more compressed PHerc0846A, the winning team refined its segment against traced papyrus fibres. Those results suggest a practical test for a surface grower. At a fold where it might change sheets, can it carry the same visible fibre across the join and retain the depth order of a crossing fibre? [Award accounts](https://scrollprize.substack.com/p/both-halves-of-pherc-846-give-up) · [Released fibre-sheet implementation](https://github.com/jeff-j-chen/fiber-sheet)
+
+## A 1.5 mm tracing experiment
+
+We placed six starts in published text regions on each of PHerc0846B, PHerc0211, PHerc0343 and PHerc0306B. We followed each local chart axis, giving 48 planned traces. Of those, 39 had sufficient reference geometry in the fixed search region. We supplied the two endpoint depths and withheld the intervening published surface. The outcome was the fraction of interior positions recovered within three native voxels, weighted equally by trace within each scroll and then by scroll. The test used raw CT and public m7 surface predictions on CPU.
+
+| Method | Mean fraction within three voxels |
+|---|---:|
+| Straight interpolation | 61.2% |
+| Interpolation snapped to a nearby m7 peak | 79.6% |
+| Minimum-cost path on m7 | 84.0% |
+| Minimum-cost path using similarity of adjacent CT depth profiles | 45.0% |
+| Combined CT profile similarity and m7 | 84.7% |
+
+We specified in advance that the combined path must improve on the strongest baseline by five percentage points on three of the four scrolls. Only PHerc0343 met that condition. The m7 path already scored 100% on the retained traces from PHerc0211 and PHerc0306B.
+
+In a second test, traces started at opposite ends and could move freely. They accepted a join only if both endpoint discrepancies and the midpoint discrepancy were within three voxels. Each proposed endpoint was a real m7 peak. We had 29 peaks matching the published chart and 48 competing peaks. The m7 path accepted 23 of 29 matches versus 14 for the combined path. Both accepted the same one of 48 competitors. On PHerc0343 their fronts agreed within two voxels while ending 12 voxels, or 104 µm, from the published chart. Anatomical inspection is still needed to decide which physical sheet that ridge follows. These counts measure agreement with released geometry. [PHerc0343 winning release](https://github.com/Nieuwlaar/pherc343-first-letters)
+
+## Can line spacing guide review?
+
+We also tested whether a periodic pattern fitted on one side of a 15 mm square predicts row positions on the other side. The two 6.4 mm flanks were separated by 2.2 mm. We chose the window from material support alone, fitted directions and pitches of 4–7 mm on the first flank, and locked the phase for the second. On the released PHerc0211 reader-v3 image, a 4.5 mm pitch retained 74% of its fitted amplitude. On the Studio image of the PHerc0846B award region in the reading order, the amplitude went from +0.0683 to −0.0202. A row-spacing filter with this behavior would discard known writing. Layout can still guide extension along a line already identified. [PHerc0211 award](https://scrollprize.substack.com/p/first-letters-emerge-from-pherc-211) · [PHerc0846B winning release](https://github.com/brkzak/Pherc0846B_submission)
+
+## Proposed validation
+
+1. On fresh regions of awarded scrolls, have a tracer establish same-sheet and different-sheet endpoint pairs from continuous fibres before seeing ink. Compare GrowPatch and the m7 path with a version that requires identifiable fibre crossings. Count correct joins, wrong joins and abstentions in clear and compressed material.
+2. Hide the coordinates of awarded writing in a set of comparable winding intervals. At equal rendering and human-review budgets, measure whether denser sampling of adjacent windings recovers more known text than the existing atlas seeds.
+3. For a faint reading, lock a 4 cm² window and its physical coordinates. Give two readers independently randomized packets of known positives, inspected blank margins and natural fibre or delamination lookalikes. Record each letter’s identity and position before revealing the labels. Count both additional correctly located letters and false calls per reviewed packet. Keep placements and model-training regions disjoint in the source CT. [First Letters criteria](https://scrollprize.org/prizes#first-letters-prizes)
