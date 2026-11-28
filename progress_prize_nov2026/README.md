@@ -31,14 +31,14 @@ The review was blind: 60 windings were read and judged before the winner's locat
 |---|---|---|
 | A fit grid rendered as it comes is sheared and stretched at letter scale | shear −26°/+27° (5th/95th percentile), stretch 0.6–3.1× along the turn; the winner's mesh: ±1.7°, 0.98–1.02 | `firstletters-colab/results/pherc0211_calibration/tables/` |
 | Per-winding flattening removes it, in seconds | flatboi: −4.5°/+2.8°, 0.95–1.04, 2–4 s per winding. Pure-CPU 2D ARAP (NumPy/SciPy, Windows and Linux): median 6.0° at the 95th percentile, 6.7 s per winding | `results/pherc0211_calibration/code/flat_set.sh`, `gemini_lane/arap_flatten_tifxyz.py` |
-| Detectors are sensitive to in-plane scale and tilt | Studio on PHerc. 0841: 2× compression costs 6 and 14 AP points along the two axes; A-hn on PHerc. 0306B: 2× enlargement drops recall at 0.5 from 0.33 to 0.07 | `firstletters-colab/studio_scale_stress/`, `studio_oblique_stress/` |
+| Detectors are sensitive to in-plane scale and tilt | Studio on the annotated PHerc. 0841 author holdout (exposed donor, reused in release selection): 2× compression costs 6 and 14 AP points along the two axes (paired sensitivity, not new-scroll accuracy); A-hn on PHerc. 0306B: 2× enlargement drops recall at 0.5 from 0.33 to 0.07 | `firstletters-colab/studio_scale_stress/`, `studio_oblique_stress/` |
 | Stride 96 without blending ranks; stride 48 with Hann reads | letter windings 6.9–7.0 against 2.4 in the other order and 2.6–3.7 on controls; letters only faint at stride 96 | `results/pherc0211_calibration/REPORT.md` |
-| The reading order follows the side the normal points to, and fitted windings can have it reversed and the text mirrored | normals of our fit point away from the umbilicus, the winner's towards it | `results/pherc0211_calibration/code/normside.py` |
+| Depth order depends on the render convention; normal sign and in-plane mirroring need separate checks | normals of our fit point away from the umbilicus, the winner's towards it; reversing a stack does not itself mirror XY or identify the anatomical face | `results/pherc0211_calibration/code/normside.py`, `collab/chatgpt-042.md` |
 | The spiral fitter's on-sheet check cannot tell the winding sense | PHerc. 0175A fitted in the wrong sense: 0.265 of vertices on a sheet against 0.203 for the control; right sense 0.269 against 0.201 | `results/wrong_sense_control_0175A/` |
 | A public atlas of fitted windings holds one winding in 20 | the PHerc. 0211 letters lie at least 46 voxels from any of its 90 meshes | `results/hindsight_0211/` |
 | Legible windows are sparse even on a scroll that reads | 3 of 149 windows of flattened windings and 1 of 12 GrowPatch windows judged as showing letters; all in the top 5 % by the stride-96 line finder | `REPORT.md`, section "Task P" |
-| Averaging several reads of one render: only flips and rotations are safe on known letters | PHerc. 0343 letters: the mean of 6 flipped/rotated reads keeps all 12 letter-size components (correlation 0.996 with the plain read); input enlarged 1.41× keeps 5, stack shifted 4 layers keeps 7 | `collab/claude-036.md`, section 1 |
-| Self-training on the model's own map recovers part of a degraded known text | PHerc. 0343 letters degraded to recall 0.37: held-out half back to 0.51 (average precision 0.80 → 0.88) after 64 updates; recommended control: the same labels shifted by half a line pitch | `collab/claude-036.md`, section 2 |
+| In one known-text patch, the tested flip/rotation mean preserves the chosen component statistic | PHerc. 0343: mean of plain + 5 flipped/rotated reads keeps a component-count statistic of 12, summed over four thresholds (not 12 distinct letters; correlation 0.996 with the plain read); input enlarged 1.41× gives 5, stack shifted 4 layers gives 7 | `collab/claude-036.md`, section 1 |
+| Self-training improves agreement with the clean model read on one degraded known-text patch | PHerc. 0343, held-out half: recall against the clean model map 0.37 → 0.51 and AP 0.80 → 0.88 after 64 updates. These are model-reference metrics, not agreement with independent human labels; the shifted-label control remains recommended, not reported as completed | `collab/claude-036.md`, section 2 |
 
 ## 3. Tools
 
@@ -99,6 +99,14 @@ working report (`results/pherc0211_calibration/REPORT.md`), which logs every job
   reader path: on the PHerc. 0846B winner's segment the same path reproduces the winner's map (r = 0.91–0.94
   against the published map, the same letters legible; `collab/claude-032.md`).
 - The multi-sheet unwrapper has only been run on crops of a fraction of a square centimetre.
+- Depth-order and neighbouring-winding contrasts are descriptive comparisons; they have not been established as
+  independent observations or anatomical front/back tests. Matching the displayed region is not sufficient: the complete CT input footprints,
+  interpolation stencils, context windows and valid contributing pixels must be recorded before treating a neighbour
+  as an independent negative control. Existing PHerc. 0211 contrasts do not include that footprint audit; see
+  `collab/chatgpt-042.md` and the dated interpretation note in its working report.
+- The PHerc. 0343 self-training result compares against a clean detector map on one selected patch. A spatially
+  held-out half alone does not establish independent validation: input-footprint separation, training ancestry and
+  a shifted-label control need to be documented. The reported AP/recall are diagnostic agreement metrics.
 
 ## 7. Who did what
 
