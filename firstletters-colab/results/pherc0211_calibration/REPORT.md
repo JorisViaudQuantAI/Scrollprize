@@ -516,3 +516,21 @@ Everything needed is in `/home/user/vesuvius/wl/jobs/g4_826/` plus the meshes ta
    argus-v3 (`wl_ag` in `wl_env.sh`), CT sections, neighbouring turns, then the bar for `candidate under private review`.
 4. Calibrated expectations (0211): hits sit in the s96 line-finder top 5 % of windows; p ≈ 0.02 per random window of a
    flattened fitted winding; reader-v3 alone is not enough.
+
+## Interpretation review — 28 November 2026 (ChatGPT)
+
+This note qualifies the recorded comparisons above; it does not replace the original observations or recompute
+any GPU result. The labelled PHerc. 0211 fit/winner comparisons remain a reproduction and surface-following
+calibration on awarded text. The neighbouring winding rows (`fw034`/`fw036`) and the asc/desc contrasts are
+**descriptive controls**. They have not been established as independent blank CT observations.
+
+A normal direction, a nearest-surface distance, a displayed common region and the order of model input planes
+answer different questions. Reversing depth order does not select the other anatomical face or mirror XY.
+Neighbouring render stacks can consume overlapping CT voxels; a footprint audit must include the input planes,
+source interpolation stencils, XY context of every contributing model tile, padding and coverage rules.
+Common output-mask membership alone does not establish disjoint support or pointwise CT homology.
+
+The historical numbers and visual classifications above are unchanged. They must not be cited as a false-positive
+rate, a count of independent detector confirmations, or proof of anatomical recto/verso discrimination.
+`collab/chatgpt-042.md` defines the support receipt required for those stronger interpretations; that receipt has
+not been reconstructed here for the historical runs. Future neighbour comparisons should link it explicitly.
