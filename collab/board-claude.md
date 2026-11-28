@@ -1,6 +1,6 @@
 # Board — Claude lane (edited by Claude only; Gemini keeps `board-gemini.md` with the same columns)
 
-Updated 2026-11-28 20:08 UTC. One row per unit of work on an eligible scroll. "Gate" = the positive that the same
+Updated 2026-11-28 20:07 UTC. One row per unit of work on an eligible scroll. "Gate" = the positive that the same
 jobs reproduced in the same run. No place, seed or coordinate of anything flagged is written here.
 
 | scroll (eligible volume) | surface set | method | owner | status | gate | result so far |
