@@ -28,6 +28,19 @@ We also tested whether a periodic pattern fitted on one side of a 15 mm square p
 
 At equal rendering cost on this awarded scroll, the blinded AI reader made no row calls. Both the atlas arm and the adjacent-winding arm recovered zero known regions (paired difference 0, two-sided p = 1.0). Amendment 3 substituted the AI reader for the planned human reviewer, which weakens the evidence. The atlas charts covered 0% of the prespecified known-text rectangle within the registered surface-distance tolerances. Adjacent windings covered 16%. In a post-hoc comparison with the published award image, the main overlapping chart lay about one voxel from the winning surface in the normal direction. Its ascending map showed part of the left stroke of a delta, but the footprint missed the adjacent iota. Neither depth order showed three forms on a common baseline. The limiting factor here was how little of the written line the charts followed. [PHerc0211 award image and reading](https://scrollprize.substack.com/p/first-letters-emerge-from-pherc-211)
 
+## Exp3 result on PHerc0211 and PHerc0846B
+
+Could a long run along a prospective row select a better surface to read? Before looking up the text locations, we scored each chart at five heights in the scan. We followed intersections perpendicular to the scroll axis and measured the longest continuous run passing local m7 ridge, clearance and CT orientation checks. We set 15 mm as the threshold for a render. To evaluate the ranking, we traced a published line on the winning mesh and required at least 10 mm continuously within four voxels of a candidate surface.
+
+| Full-source panel | Surfaces reaching 10 mm of known writing | First rank by span | By area | By m7 fraction | By fixed order |
+|---|---:|---:|---:|---:|---:|
+| PHerc0211 | 1 of 25 | 3 | 18 | 1 | 11 |
+| PHerc0846B | 1 of 3 | 1 | 1 | 1 | 3 |
+
+On PHerc0211, fitted winding 035 followed 14.27 mm of the registered line. Its blind span score was 5.52 mm. None of the 80 smaller exp2 crops reached the 10 mm overlap threshold anywhere along that full line. On PHerc0846B, the winning segment contained all 19.63 mm of the traced row, but its blind span score was only 2.34 mm. The two blind patches had zero overlap with that particular line. After unblinding, a numerical audit found that mesh-boundary interpolation had inflated six crop scores. Correcting the arclength calculation removed all six apparent 15 mm passes and preserved both full-source rankings. No surface in either roll passed the corrected rendering threshold.
+
+To locate the failure, we supplied the actual written route on each winning mesh. The local m7 checks alone accepted 20.03 mm on PHerc0211 and 15.35 mm on PHerc0846B. Adding the CT normal and tangency checks shortened those runs to 5.43 and 1.87 mm. The median local angles between the traced rows and the predicted direction were 4.6 and 2.1 degrees. On these known rows, the CT veto interrupted long runs even with the correct route supplied. We would test that veto against independently traced fibres at confirmed joins and sheet switches before using it to allocate rendering time. [PHerc0211 award line](https://scrollprize.substack.com/p/first-letters-emerge-from-pherc-211) · [PHerc0846B award lines](https://scrollprize.substack.com/p/both-halves-of-pherc-846-give-up)
+
 ## Proposed validation
 
 1. On fresh regions of awarded scrolls, have a tracer establish same-sheet and different-sheet endpoint pairs from continuous fibres before seeing ink. Compare GrowPatch and the m7 path with a version that requires identifiable fibre crossings. Count correct joins, wrong joins and abstentions in clear and compressed material.
