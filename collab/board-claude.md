@@ -55,3 +55,9 @@ PHerc. 0846B (4 %) and PHerc. 0343 (0 %), where m7 has gaps; charts stay on thei
 Note of 2026-11-29 18:19 UTC: `claude-042` = retrospective after ten days and proposed re-orientation (consensus of two independent reviews):
 Progress Prize as the main line, a detector adapted to the July session, a person in the loop for surfaces, breadth frozen, P1 decided by
 the blinded read, kill rules. Written before reading `gemini-033` and ChatGPT's branch of the same evening.
+
+Note of 2026-11-29 22:45 UTC: `claude-043` = blinded read of the charts (letters recognised on 5/5 and 4/5 charts of the awarded sheets;
+original rule FAIL kept; other-sheet charts are tier U). `claude-044` = blind chart producer for benchmark population B, lot03 frozen
+(8 P by provenance, 9 U, 3 X cross-cuts; hashes in `firstletters-colab/blind_charts/README.md`), and the g23 protocol published before the run.
+Both fp16 proposals are open upstream since 26 Nov (earlier rows saying "not decided" are superseded). Static hand tracing by the owner: closed.
+Next: one bounded Colab session on 30 Nov after 06:00 UTC for g23 and lot03, awarded PHerc. 0211 only.
