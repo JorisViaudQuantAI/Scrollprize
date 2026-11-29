@@ -1,0 +1,25 @@
+# Blind reading, reader A
+
+Only `lot/LIRE.md` and `lot/L01.png` to `lot/L17.png` were opened. No other file or folder was opened, listed or searched; nothing outside the lot folder was shown to me.
+
+| image | writing | half | letter-like forms on one baseline | confidence | what I see (shapes only) |
+|---|---|---|---|---|---|
+| L01 | no | none | 0 | medium | Left: sparse isolated round blobs. Right: dense irregular patchwork of soft blobs filling most of the field, no strokes of even width, no row. |
+| L02 | yes | right | 3 | high | Right: one row of smooth, even-width bright strokes: a faint bracket/hook shape at left, a tall upright with a branch going right, then a cup-shaped curve cut by the edge. Left: scattered blobs only. |
+| L03 | unsure | left | 2 | low | Two horizontal bands of bright patches separated by a dark band, seen in both halves at the same heights; in the left half the bands contain arc and arch shapes, but edges are soft and lumpy, not clean strokes. |
+| L04 | no | none | 0 | medium | Both halves: blobs arranged on a faint vertical/horizontal grid (fibre-like streaks); right has one upright bar with a wedge beside it, but nothing forming a row of shapes. |
+| L05 | yes | left | 3 | medium | Left: thick smooth strokes in an upper row: a lump at the left edge, an upright with a hooked top, a square bracket-like form open to the left; a second row at the bottom with a ring-like arc. Right: irregular blobs. |
+| L06 | yes | right | 4 | high | Right: a row of clean angular strokes: an angle open to the right, a V shape, an arch joined to it, then upright strokes with a curve at the bottom; lumpy patches below. Left: few faint blobs. |
+| L07 | no | none | 0 | medium | Left: diffuse cloudy patches, brighter toward the right side. Right: a few isolated blobs and a short bar with a drop under it; no connected strokes, no clear row. |
+| L08 | yes | right | 3 | high | Right: upper row with a squared bracket/gate shape (bar on top, two legs), a short upright bar, and a form with two bulges open to the left; lower row with zigzag and hooked strokes. Left: faint blobs. |
+| L09 | unsure | left | 3 | low | Left: three thick smooth strokes along the top (a slanted lump, an upright bar, a curved hook), then a lumpy mass in the middle and blobs below. Right: softer patches partly echoing the same places. |
+| L10 | yes | right | 3 | high | Right: one row of thick connected strokes: a waisted form at the left edge, a loop joined to a long horizontal stroke with a rising knob, and another form at the right edge. Left: scattered blobs. Lower corner masked black. |
+| L11 | yes | left | 4 | high | Left: two rows of strokes. Upper: an upright bar, a curled form, a rounded form with a dark centre. Lower: a T-like cross, an inverted-V form, an upright with a separate dot above it, and a wedge at the edge. Right: faint blobs. |
+| L12 | yes | right | 2 | medium | Right: a thick wavy stroke with a short drop at its left end, and a second form cut by the right edge; a couple of blobs below. Left: sparse dots. About half the field is masked black. |
+| L13 | unsure | left | 0 | low | Left: a vertical band of joined lumps running top to bottom (could be a row seen rotated, or a fibre/crack band); shapes are lumpy with no clear letter outline. Right: scattered short horizontal dashes. |
+| L14 | yes | left | 3 | medium | Left: a middle row with a curled form, a short upright, and a hooked form with a stem; at the bottom a ring/arch shape. Top has separate blobs. Right: a few faint round dots. |
+| L15 | yes | right | 4 | high | Right: upper row with a rounded form with inner detail, a clear ring with a dark centre, a curved bracket with a foot, and a bar at the edge; lower row with an inverted-V form and an upright with a foot. Left: sparse dots. |
+| L16 | yes | right | 3 | high | Right: a middle row with a strong zigzag stroke (three peaks) starting from a lump at the left, then a separate upright with a thick top; another row of upright strokes along the top. Left: few dots, one bright patch at the bottom right. |
+| L17 | yes | right | 3 | medium | Right: one row with a small ring at the left edge, a short lumpy form, a faint cross-like mark, and a tall upright with a branch going right; blobs below. Left: scattered blobs. |
+
+Overall: I am fairly sure about the images where one half shows smooth, saturated strokes of even width that line up in a row while the other half shows only loose blobs (L02, L06, L08, L10, L11, L15, L16); L05, L12, L14 and L17 show the same kind of strokes but fewer, weaker or cut by the mask, so medium. The hard cases are L03, L09 and L13, where bright material is organised in bands but the shapes are lumpy, and in L03 and L09 the same pattern appears in both halves, which fits surface structure as well as ink; L01, L04 and L07 look like texture with no stroke shapes. The main difficulties were the heavy blur (a blob and a short stroke look alike), the small field (only two or three forms fit, often cut by an edge or the mask), and the fact that a row of blobs alone can mimic a line of writing. The counts in column 3 are approximate to within one form.
