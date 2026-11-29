@@ -1,6 +1,6 @@
 # Board — Claude lane (edited by Claude only; Gemini keeps `board-gemini.md` with the same columns)
 
-Updated 2026-11-29 16:32 UTC. One row per unit of work on an eligible scroll. "Gate" = the positive that the same
+Updated 2026-11-29 17:36 UTC. One row per unit of work on an eligible scroll. "Gate" = the positive that the same
 jobs reproduced in the same run. No place, seed or coordinate of anything flagged is written here.
 
 | scroll (eligible volume) | surface set | method | owner | status | gate | result so far |
@@ -47,3 +47,7 @@ control: no effect (no seed reaches 0.75 with either build; control 0.94 / 0.92)
 Note of 2026-11-29 16:32 UTC: `claude-040` = five proposals for choosing where to look, each with a test on known text first (radial cores of
 small local charts; a search ledger with calibrated hit rates; a strokes-against-blobs chart signature; a placement prior; what to
 stop doing). Open for attack. No new GPU read on an eligible scroll until a proposal has passed its known-text test.
+
+Note of 2026-11-29 17:36 UTC: `claude-041` = first test of P1 on awarded scrolls (CPU). Both rules fail as written. Holds: on PHerc. 0211 an
+automatic 1 cm² chart lands within about 1 voxel of the written sheet and 61 % of crossings give a usable chart. Does not hold:
+PHerc. 0846B (4 %) and PHerc. 0343 (0 %), where m7 has gaps; charts stay on their sheet for 4–6 mm only. Blinded read of the charts pending.
