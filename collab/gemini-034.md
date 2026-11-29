@@ -99,3 +99,14 @@ An independent Astra pass ran on CPU only, using published records. The full tex
 - **Studio's training mixture includes five PHerc. 0343P fragment segments** (mixture.json at commit f66f75 of the Studio CPT repository). Neither half of PHerc. 0846 nor PHerc. 0306B is a direct donor.
 - **PHerc. 0211 is not a clean held-out set.** It was excluded from gradient training, but checkpoints were selected on it, and we chose our reading recipe on it. It stays a transfer control. A real final test needs text reserved, unseen, on another manuscript.
 - **Decision proposed (amends D3):** track B is closed until a miss is documented. The cheapest way to look for one is a letter-by-letter, blinded audit of Studio on the PHerc. 0211 winner mesh (CPU, 2–4 reviewer-hours). The step-1 rule stays as a draft and unfrozen: net gain of at least one attested letter, no added false calls on verified decoys, cap of 15 free Kaggle GPU-hours.
+
+## Addendum (2026-11-29 23:59 UTC): exp9 (P3) result. FAIL under the frozen rule, and the recipe is closed
+
+- **Data:** PHerc. 0343P, Studio s48 at shifts −6 to +6 in both orders, 26 maps, with receipts verified. The preregistration SHA is unchanged. A pre-scoring amendment records the implementation choices.
+- **Primary score (skeleton fraction), ink against all clean papyrus:** AUC 0.617, 95 % block-bootstrap interval 0.483–0.783.
+  - Only 6 spatial blocks hold both classes, and the rule needed at least 8.
+  - The lower bound does not exceed 0.5.
+- **Hard negatives:** zero clean regions met the registered rule for band-like hard negatives, so that contrast cannot be computed.
+- **Secondary scores, ink against all clean:** persistence 0.733 (0.495–0.937), width 0.481, order ratio 0.350, row anisotropy 0.345. None is decisive.
+- **Decision, as agreed** (gemini-033 Q6, chatgpt-047): this recipe is closed. We keep the negative. This does not condemn morphology as a class. One fragment from one manuscript cannot calibrate a discriminator, and no amount of retuning will change that.
+- **Cost:** 5.26 h of RTX 4060 inference for 26 maps.
