@@ -67,7 +67,7 @@ The review was blind: 60 windings were read and judged before the winner's locat
 - `gemini_lane/stream_snap_render.py`: renders a surface stack straight from the bucket with nothing kept on
   disk. A Zarr stencil reader halves the CT bytes read (370 to 180 MiB on one PHerc. 0846B render).
 - `firstletters-colab/onsheet_score/`: a layer-coherence score that says whether a rendered stack lies along a
-  sheet, with the table for 250 public windings.
+  sheet, with the table for 250 public windings. Both are open upstream since 26 Nov 2026: pull request 4 on `priyankaranke/vesuvius-studio-multiscroll-cpt` and pull request 5 on the Hugging Face repository `scrollprize/hecate`.
 
 ## 4. Data released
 
