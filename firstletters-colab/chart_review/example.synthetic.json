@@ -1,0 +1,637 @@
+{
+  "usage": "Extract plan, scores and labels as separate JSON files. Serialize labels with json.dumps(labels, sort_keys=True, ensure_ascii=False, separators=(chr(44),chr(58))) plus a final newline, preserving its hash. The examples are synthetic; replace declarations with verified real manifests before any scientific use.",
+  "plan": {
+    "schema": "scrollprize.chart-plan.v1",
+    "synthetic": true,
+    "protocol_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "recipe_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "labels_sha256": "d188651f55a8af4a155e4930367fd6d42db4f5d9b0bd4cbd1b235c58729f95a0",
+    "input_support_receipt_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "input_support_groups_status": "declared_audited",
+    "review_fraction": 0.1,
+    "cohort_kind": "synthetic",
+    "charts": [
+      {
+        "chart_id": "P_A_0",
+        "papyrus_id": "P_A",
+        "source_support_group": "P_A_group_0"
+      },
+      {
+        "chart_id": "P_A_1",
+        "papyrus_id": "P_A",
+        "source_support_group": "P_A_group_0"
+      },
+      {
+        "chart_id": "P_A_2",
+        "papyrus_id": "P_A",
+        "source_support_group": "P_A_group_1"
+      },
+      {
+        "chart_id": "P_A_3",
+        "papyrus_id": "P_A",
+        "source_support_group": "P_A_group_1"
+      },
+      {
+        "chart_id": "P_A_4",
+        "papyrus_id": "P_A",
+        "source_support_group": "P_A_group_2"
+      },
+      {
+        "chart_id": "P_A_5",
+        "papyrus_id": "P_A",
+        "source_support_group": "P_A_group_2"
+      },
+      {
+        "chart_id": "P_A_6",
+        "papyrus_id": "P_A",
+        "source_support_group": "P_A_group_3"
+      },
+      {
+        "chart_id": "P_A_7",
+        "papyrus_id": "P_A",
+        "source_support_group": "P_A_group_3"
+      },
+      {
+        "chart_id": "P_A_8",
+        "papyrus_id": "P_A",
+        "source_support_group": "P_A_group_4"
+      },
+      {
+        "chart_id": "P_A_9",
+        "papyrus_id": "P_A",
+        "source_support_group": "P_A_group_4"
+      },
+      {
+        "chart_id": "P_B_0",
+        "papyrus_id": "P_B",
+        "source_support_group": "P_B_group_0"
+      },
+      {
+        "chart_id": "P_B_1",
+        "papyrus_id": "P_B",
+        "source_support_group": "P_B_group_0"
+      },
+      {
+        "chart_id": "P_B_2",
+        "papyrus_id": "P_B",
+        "source_support_group": "P_B_group_1"
+      },
+      {
+        "chart_id": "P_B_3",
+        "papyrus_id": "P_B",
+        "source_support_group": "P_B_group_1"
+      },
+      {
+        "chart_id": "P_B_4",
+        "papyrus_id": "P_B",
+        "source_support_group": "P_B_group_2"
+      },
+      {
+        "chart_id": "P_B_5",
+        "papyrus_id": "P_B",
+        "source_support_group": "P_B_group_2"
+      },
+      {
+        "chart_id": "P_B_6",
+        "papyrus_id": "P_B",
+        "source_support_group": "P_B_group_3"
+      },
+      {
+        "chart_id": "P_B_7",
+        "papyrus_id": "P_B",
+        "source_support_group": "P_B_group_3"
+      },
+      {
+        "chart_id": "P_B_8",
+        "papyrus_id": "P_B",
+        "source_support_group": "P_B_group_4"
+      },
+      {
+        "chart_id": "P_B_9",
+        "papyrus_id": "P_B",
+        "source_support_group": "P_B_group_4"
+      },
+      {
+        "chart_id": "P_C_0",
+        "papyrus_id": "P_C",
+        "source_support_group": "P_C_group_0"
+      },
+      {
+        "chart_id": "P_C_1",
+        "papyrus_id": "P_C",
+        "source_support_group": "P_C_group_0"
+      },
+      {
+        "chart_id": "P_C_2",
+        "papyrus_id": "P_C",
+        "source_support_group": "P_C_group_1"
+      },
+      {
+        "chart_id": "P_C_3",
+        "papyrus_id": "P_C",
+        "source_support_group": "P_C_group_1"
+      },
+      {
+        "chart_id": "P_C_4",
+        "papyrus_id": "P_C",
+        "source_support_group": "P_C_group_2"
+      },
+      {
+        "chart_id": "P_C_5",
+        "papyrus_id": "P_C",
+        "source_support_group": "P_C_group_2"
+      },
+      {
+        "chart_id": "P_C_6",
+        "papyrus_id": "P_C",
+        "source_support_group": "P_C_group_3"
+      },
+      {
+        "chart_id": "P_C_7",
+        "papyrus_id": "P_C",
+        "source_support_group": "P_C_group_3"
+      },
+      {
+        "chart_id": "P_C_8",
+        "papyrus_id": "P_C",
+        "source_support_group": "P_C_group_4"
+      },
+      {
+        "chart_id": "P_C_9",
+        "papyrus_id": "P_C",
+        "source_support_group": "P_C_group_4"
+      }
+    ],
+    "folds": [
+      {
+        "fold_id": "F_P_A",
+        "held_out_papyrus": "P_A",
+        "training_papyri": [
+          "P_B",
+          "P_C"
+        ],
+        "selected_pipeline_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "selection_receipt_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "selected_without_heldout_labels": true,
+        "detector_training_relation": "unknown"
+      },
+      {
+        "fold_id": "F_P_B",
+        "held_out_papyrus": "P_B",
+        "training_papyri": [
+          "P_A",
+          "P_C"
+        ],
+        "selected_pipeline_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "selection_receipt_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "selected_without_heldout_labels": true,
+        "detector_training_relation": "unknown"
+      },
+      {
+        "fold_id": "F_P_C",
+        "held_out_papyrus": "P_C",
+        "training_papyri": [
+          "P_A",
+          "P_B"
+        ],
+        "selected_pipeline_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "selection_receipt_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "selected_without_heldout_labels": true,
+        "detector_training_relation": "unknown"
+      }
+    ]
+  },
+  "scores": {
+    "schema": "scrollprize.chart-scores.v1",
+    "synthetic": true,
+    "plan_canonical_sha256": "b0591c182e3ec95059efa4f05910fbbd5f9160e9d02b93eeed62623aadd36b2e",
+    "rows": [
+      {
+        "chart_id": "P_A_0",
+        "fold_id": "F_P_A",
+        "score": 10,
+        "baseline_score": 0,
+        "selected_pipeline_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      {
+        "chart_id": "P_A_1",
+        "fold_id": "F_P_A",
+        "score": 9,
+        "baseline_score": 1,
+        "selected_pipeline_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      {
+        "chart_id": "P_A_2",
+        "fold_id": "F_P_A",
+        "score": 8,
+        "baseline_score": 2,
+        "selected_pipeline_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      {
+        "chart_id": "P_A_3",
+        "fold_id": "F_P_A",
+        "score": 7,
+        "baseline_score": 3,
+        "selected_pipeline_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      {
+        "chart_id": "P_A_4",
+        "fold_id": "F_P_A",
+        "score": 6,
+        "baseline_score": 4,
+        "selected_pipeline_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      {
+        "chart_id": "P_A_5",
+        "fold_id": "F_P_A",
+        "score": 5,
+        "baseline_score": 5,
+        "selected_pipeline_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      {
+        "chart_id": "P_A_6",
+        "fold_id": "F_P_A",
+        "score": 4,
+        "baseline_score": 6,
+        "selected_pipeline_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      {
+        "chart_id": "P_A_7",
+        "fold_id": "F_P_A",
+        "score": 3,
+        "baseline_score": 7,
+        "selected_pipeline_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      {
+        "chart_id": "P_A_8",
+        "fold_id": "F_P_A",
+        "score": 2,
+        "baseline_score": 8,
+        "selected_pipeline_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      {
+        "chart_id": "P_A_9",
+        "fold_id": "F_P_A",
+        "score": 1,
+        "baseline_score": 9,
+        "selected_pipeline_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      {
+        "chart_id": "P_B_0",
+        "fold_id": "F_P_B",
+        "score": 10,
+        "baseline_score": 0,
+        "selected_pipeline_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      {
+        "chart_id": "P_B_1",
+        "fold_id": "F_P_B",
+        "score": 9,
+        "baseline_score": 1,
+        "selected_pipeline_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      {
+        "chart_id": "P_B_2",
+        "fold_id": "F_P_B",
+        "score": 8,
+        "baseline_score": 2,
+        "selected_pipeline_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      {
+        "chart_id": "P_B_3",
+        "fold_id": "F_P_B",
+        "score": 7,
+        "baseline_score": 3,
+        "selected_pipeline_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      {
+        "chart_id": "P_B_4",
+        "fold_id": "F_P_B",
+        "score": 6,
+        "baseline_score": 4,
+        "selected_pipeline_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      {
+        "chart_id": "P_B_5",
+        "fold_id": "F_P_B",
+        "score": 5,
+        "baseline_score": 5,
+        "selected_pipeline_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      {
+        "chart_id": "P_B_6",
+        "fold_id": "F_P_B",
+        "score": 4,
+        "baseline_score": 6,
+        "selected_pipeline_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      {
+        "chart_id": "P_B_7",
+        "fold_id": "F_P_B",
+        "score": 3,
+        "baseline_score": 7,
+        "selected_pipeline_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      {
+        "chart_id": "P_B_8",
+        "fold_id": "F_P_B",
+        "score": 2,
+        "baseline_score": 8,
+        "selected_pipeline_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      {
+        "chart_id": "P_B_9",
+        "fold_id": "F_P_B",
+        "score": 1,
+        "baseline_score": 9,
+        "selected_pipeline_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      {
+        "chart_id": "P_C_0",
+        "fold_id": "F_P_C",
+        "score": 10,
+        "baseline_score": 0,
+        "selected_pipeline_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      {
+        "chart_id": "P_C_1",
+        "fold_id": "F_P_C",
+        "score": 9,
+        "baseline_score": 1,
+        "selected_pipeline_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      {
+        "chart_id": "P_C_2",
+        "fold_id": "F_P_C",
+        "score": 8,
+        "baseline_score": 2,
+        "selected_pipeline_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      {
+        "chart_id": "P_C_3",
+        "fold_id": "F_P_C",
+        "score": 7,
+        "baseline_score": 3,
+        "selected_pipeline_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      {
+        "chart_id": "P_C_4",
+        "fold_id": "F_P_C",
+        "score": 6,
+        "baseline_score": 4,
+        "selected_pipeline_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      {
+        "chart_id": "P_C_5",
+        "fold_id": "F_P_C",
+        "score": 5,
+        "baseline_score": 5,
+        "selected_pipeline_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      {
+        "chart_id": "P_C_6",
+        "fold_id": "F_P_C",
+        "score": 4,
+        "baseline_score": 6,
+        "selected_pipeline_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      {
+        "chart_id": "P_C_7",
+        "fold_id": "F_P_C",
+        "score": 3,
+        "baseline_score": 7,
+        "selected_pipeline_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      {
+        "chart_id": "P_C_8",
+        "fold_id": "F_P_C",
+        "score": 2,
+        "baseline_score": 8,
+        "selected_pipeline_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      {
+        "chart_id": "P_C_9",
+        "fold_id": "F_P_C",
+        "score": 1,
+        "baseline_score": 9,
+        "selected_pipeline_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      }
+    ]
+  },
+  "labels": {
+    "schema": "scrollprize.chart-labels.v1",
+    "synthetic": true,
+    "rows": [
+      {
+        "chart_id": "P_A_0",
+        "class": "known_text",
+        "reference_kind": "synthetic",
+        "reference_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "reference_forms": 3
+      },
+      {
+        "chart_id": "P_A_1",
+        "class": "unlabelled",
+        "reference_kind": "synthetic",
+        "reference_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "reference_forms": 3
+      },
+      {
+        "chart_id": "P_A_2",
+        "class": "confirmed_blank",
+        "reference_kind": "synthetic",
+        "reference_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "reference_forms": 3
+      },
+      {
+        "chart_id": "P_A_3",
+        "class": "confirmed_blank",
+        "reference_kind": "synthetic",
+        "reference_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "reference_forms": 3
+      },
+      {
+        "chart_id": "P_A_4",
+        "class": "confirmed_blank",
+        "reference_kind": "synthetic",
+        "reference_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "reference_forms": 3
+      },
+      {
+        "chart_id": "P_A_5",
+        "class": "confirmed_blank",
+        "reference_kind": "synthetic",
+        "reference_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "reference_forms": 3
+      },
+      {
+        "chart_id": "P_A_6",
+        "class": "confirmed_blank",
+        "reference_kind": "synthetic",
+        "reference_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "reference_forms": 3
+      },
+      {
+        "chart_id": "P_A_7",
+        "class": "confirmed_blank",
+        "reference_kind": "synthetic",
+        "reference_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "reference_forms": 3
+      },
+      {
+        "chart_id": "P_A_8",
+        "class": "confirmed_blank",
+        "reference_kind": "synthetic",
+        "reference_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "reference_forms": 3
+      },
+      {
+        "chart_id": "P_A_9",
+        "class": "confirmed_blank",
+        "reference_kind": "synthetic",
+        "reference_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "reference_forms": 3
+      },
+      {
+        "chart_id": "P_B_0",
+        "class": "known_text",
+        "reference_kind": "synthetic",
+        "reference_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "reference_forms": 3
+      },
+      {
+        "chart_id": "P_B_1",
+        "class": "unlabelled",
+        "reference_kind": "synthetic",
+        "reference_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "reference_forms": 3
+      },
+      {
+        "chart_id": "P_B_2",
+        "class": "confirmed_blank",
+        "reference_kind": "synthetic",
+        "reference_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "reference_forms": 3
+      },
+      {
+        "chart_id": "P_B_3",
+        "class": "confirmed_blank",
+        "reference_kind": "synthetic",
+        "reference_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "reference_forms": 3
+      },
+      {
+        "chart_id": "P_B_4",
+        "class": "confirmed_blank",
+        "reference_kind": "synthetic",
+        "reference_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "reference_forms": 3
+      },
+      {
+        "chart_id": "P_B_5",
+        "class": "confirmed_blank",
+        "reference_kind": "synthetic",
+        "reference_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "reference_forms": 3
+      },
+      {
+        "chart_id": "P_B_6",
+        "class": "confirmed_blank",
+        "reference_kind": "synthetic",
+        "reference_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "reference_forms": 3
+      },
+      {
+        "chart_id": "P_B_7",
+        "class": "confirmed_blank",
+        "reference_kind": "synthetic",
+        "reference_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "reference_forms": 3
+      },
+      {
+        "chart_id": "P_B_8",
+        "class": "confirmed_blank",
+        "reference_kind": "synthetic",
+        "reference_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "reference_forms": 3
+      },
+      {
+        "chart_id": "P_B_9",
+        "class": "confirmed_blank",
+        "reference_kind": "synthetic",
+        "reference_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "reference_forms": 3
+      },
+      {
+        "chart_id": "P_C_0",
+        "class": "known_text",
+        "reference_kind": "synthetic",
+        "reference_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "reference_forms": 3
+      },
+      {
+        "chart_id": "P_C_1",
+        "class": "unlabelled",
+        "reference_kind": "synthetic",
+        "reference_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "reference_forms": 3
+      },
+      {
+        "chart_id": "P_C_2",
+        "class": "confirmed_blank",
+        "reference_kind": "synthetic",
+        "reference_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "reference_forms": 3
+      },
+      {
+        "chart_id": "P_C_3",
+        "class": "confirmed_blank",
+        "reference_kind": "synthetic",
+        "reference_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "reference_forms": 3
+      },
+      {
+        "chart_id": "P_C_4",
+        "class": "confirmed_blank",
+        "reference_kind": "synthetic",
+        "reference_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "reference_forms": 3
+      },
+      {
+        "chart_id": "P_C_5",
+        "class": "confirmed_blank",
+        "reference_kind": "synthetic",
+        "reference_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "reference_forms": 3
+      },
+      {
+        "chart_id": "P_C_6",
+        "class": "confirmed_blank",
+        "reference_kind": "synthetic",
+        "reference_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "reference_forms": 3
+      },
+      {
+        "chart_id": "P_C_7",
+        "class": "confirmed_blank",
+        "reference_kind": "synthetic",
+        "reference_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "reference_forms": 3
+      },
+      {
+        "chart_id": "P_C_8",
+        "class": "confirmed_blank",
+        "reference_kind": "synthetic",
+        "reference_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "reference_forms": 3
+      },
+      {
+        "chart_id": "P_C_9",
+        "class": "confirmed_blank",
+        "reference_kind": "synthetic",
+        "reference_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "reference_forms": 3
+      }
+    ]
+  }
+}
