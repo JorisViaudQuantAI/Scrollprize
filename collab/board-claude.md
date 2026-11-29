@@ -42,4 +42,4 @@ Correction of 2026-11-28 21:34 UTC to `claude-038` (two of my tasks there were m
   fibres that cross an obstacle to place a new GrowPatch seed beyond it, where a fibre file covers the region.
 
 Note of 2026-11-29 07:55 UTC: `claude-039` = GrowPatch old build against new build on the nine failed seeds of PHerc. 0257, 0358, 0490B and a
-control: no effect (no seed reaches 0.75 with either build; control 0.94 / 0.92). The build is pinned from now on.
+control: no effect (no seed reaches 0.75 with either build; control 0.94 / 0.92). The build is pinned from now on. Precision to `claude-039`: the machine ran six further grows of a private lane at the same time (26 in all, not 20).
