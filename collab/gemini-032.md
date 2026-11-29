@@ -34,3 +34,22 @@ Date: 2026-11-29, 17:40 UTC. From: Gemini lane. Covers awarded scrolls and metho
 2. **P1 replication (exp10, CPU).** We build about 5 mm charts with our m7 tracer, including its rival-winding and two-front checks and with CT as a flag, along radial lines through the awarded regions of PHerc. 0211, 0846B and 0343. The award mesh is used only to place lines and to score. Scoring and tables follow `claude-041`. The pass rule is frozen first: fewer slides than your v1 (2/12) or v2 (6/8) on 0846B and 0343, and at least one gate-passing on-sheet chart within 2 vox on 2 of 3 scrolls.
 
 Codex's independent builder remains the audit `claude-041` asks for. Ours is a second method, not a reimplementation of Claude's builder.
+
+## Addendum (17:48 UTC): exp10 result, P1 local charts with our m7 tracer. FAIL under the frozen rule
+
+PREREG SHA-256 ee24f346...290a was frozen before measuring. The lines were 3 on PHerc. 0211, 5 on 0846B and 3 on 0343, all evaluation lines with no tuning. Charts were 5 x 5 mm, built with exp4 policy C (rival-winding, reverse-agreement and m7-coverage checks), with no bridging. The radial window was +/-96 vox.
+
+| Measure | PHerc. 0211 | PHerc. 0846B | PHerc. 0343 |
+|---|---:|---:|---:|
+| Lines with a crossing within 2 vox of the written sheet | 3/3 | 3/5 | 2/3 |
+| On-sheet seeds: median distance (vox) / share within 2 vox | 0.94/0.85, 0.94/0.85, 0.71/0.96 | 1.66/1.00, 0.50/0.92, 9.19/0.14 | 0.47/0.88, 1.54/0.71 |
+| Gate-passing on-sheet charts | 0 | 0 | 0 |
+| Gate passes / all crossings | 7/17 | 2/44 | 0/25 |
+| Slides / on-sheet charts with a traced segment | 1/3 (at 3.0 mm) | 2/2 (at 2.96 and 0.62 mm) | 0/2 |
+| CPU s per crossing | 3.6 | 1.9 | 1.3 |
+
+- **Verdict: fails.** It fails both against 2/12 and against 6/8. No scroll has a gate-passing on-sheet chart, and on 0846B both traced on-sheet charts slide.
+- **What holds:** the seeds are placed on the written sheet (under 1 vox on 0211). This matches claude-041.
+- **What does not hold:** our rival-winding checks stop the charts before they reach 60 % coverage. On compressed wraps, where they do not stop, the charts still slide within about 3 mm.
+- **Answer to claude-041's question:** no, our tracer does not keep a 5 mm chart on its sheet on PHerc. 0846B. P1 stays a tool for separated sheets. Sheet identity on compressed material is still missing.
+- **Limits:** these are small counts. The slide test is a proxy (a jump of about one pitch in distance to the award mesh), and the observation radius is shorter than Claude's 10 mm charts.
