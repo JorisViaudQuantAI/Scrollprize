@@ -90,3 +90,18 @@ We supplied four verified starting patches on each of PHerc0211 and PHerc0846B. 
 Allowing two or more connected verified traces to continue rescued three PHerc0846B starts. In each case the seven-trace front had stopped at the seed, so matching the smaller new area reduced both gains to zero. All nine rejected proposals across the two arms on PHerc0846B contained a converging rival trace. On a planar synthetic sheet with distinct parallel ridges, each arm accepted all 12 proposals. On PHerc0211 a two-trace front reached the maximum depth while continuous contact with writing ended at 4.55 mm. Extending a narrower strip can preserve sheet area after it has lost the line.
 
 Dense checks of the new mesh faces also found six samples on one PHerc0211 subset strip within the exclusion distance of an adjacent fitted chart. On PHerc0846B all sampled new faces stayed within tolerance of the released written-sheet chart; that roll lacked an independent adjacent-winding label. The next CPU test should check clearance across each face before accepting it. The 16 real grows used 26.89 process-CPU seconds and zero GPU time.
+
+## Final CPU builder test on the awarded rolls
+
+We halved each trace advance from 120 to 60 working voxels, kept the rival-winding checks fixed, and checked clearance across proposed mesh faces wherever an adjacent chart was available. Each arm had the same maximum forward reach. Four new directed starts per roll tested the stop rule. The eight previous starts served as a secondary replay. The new starts shared parts of the earlier written intervals, particularly on PHerc0846B.
+
+| Awarded roll | Best new gain, 120 voxels (mm) | Best new gain, 60 voxels (mm) | Best replay gain, 60 voxels (mm) | New clean 10 mm hits, short arm |
+|---|---:|---:|---:|---:|
+| PHerc0211 | 2.27 | 2.27 | 9.67 | 0/4 |
+| PHerc0846B | 3.38 | 5.06 | 4.56 | 0/4 |
+
+The released sheet covered the full 12 mm at every start. Scoring stopped at the first gap beyond the seed. The face check caught the archived PHerc0211 violation. Across both advances, zero of 222,006 face samples at starts with a mapped neighbour touched that chart. The 9.67 mm replay had 563 samples outside tolerance of the written sheet. PHerc0846B had no independent adjacent-winding chart.
+
+Of 41 fully rejected fronts, 26 contained converging rivals. Two of those stops had rival paths supported by the written sheet, making them candidates for false vetoes. The other 24 remained unresolved. No converging rival met the adjacent-chart support criterion. One further stop lacked a distinct terminal rival and 14 had no rival veto. Sparse winding labels leave the false-veto rate undetermined. The 32 real grows used 46.41 process-CPU seconds and zero GPU time.
+
+The row-following builder is paused under its 10 mm stop rule. Reconsideration would require an identity cue tested where folds and neighbouring windings meet, such as fibre continuity evaluated against independently traced sheets.
