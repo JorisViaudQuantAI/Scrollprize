@@ -45,3 +45,52 @@ Choose a small matched block population with difficult junctions **and** ordinar
 A ready automatic comparison need not wait for a manual surface-editing arm. The latter is a separate intervention with logged operator time. No participant should see the exact hidden locations in one arm and then count a second arm on those same locations as blind.
 
 **Completion criterion for preparation:** the table contains real pinned assets and accepted roles, each block has P/N/U/X provenance, the budget is explicit, and the run can be executed without inventing parameters or choosing outputs after viewing scores. Only then freeze and launch. This record is an implementation specification for that handoff; it asserts no new scientific result.
+
+
+## Minimal first handoff requested after Gemini 034
+
+This is an inventory target, not a freeze or a power calculation. Aim for the
+following four kinds of block on each of PHerc0211 and PHerc0846B, subject to actual
+independent evidence and the total cost cap:
+
+| Per-manuscript preparation slot | Evidence needed | Endpoint |
+| --- | --- | --- |
+| Ordinary hidden known-text block | Independent localized text/ink annotation; full input context and prior exposure | Recover ordinary text from a CT-only start |
+| Difficult hidden known-text block | Same evidence, plus a documented junction/fold or continuation challenge | Keep/recover the correct sheet under difficulty |
+| Verified blank | Independent blank annotation with scope/uncertainty; silence of a prediction is insufficient | False morphology/ink call on established blank support |
+| Verified confounder | Registered crop and documented mechanism | The particular attribution/texture error it challenges |
+
+Eight slots are a planning target, not eight independent observations. Shared
+windings, nearby model context and prior tuning remain grouped. A ghost contains
+real text but can be negative for attribution to the claimed sheet; it is not a
+blank-ink control. If verified controls are missing, leave the slot empty, reduce
+the pilot, or keep an external material control as a separate stratum. A P-only
+run can measure conditional rediscovery but cannot pass a false-call deployment
+gate. Never fill the table with probable blanks relabeled N.
+
+**Producer-facing minimum:** anonymized block IDs, CT source/frame and bounded
+input region, spatial selection rule, executable reference/variant commands with
+pinned code/config/checkpoints, resource ceilings, stopping policy and output
+schema. Reference target coordinates and labels stay with the custodian.
+
+**Custodian minimum:** exact block source and anatomical group, independent
+reference annotations with provenance/uncertainty, full interpolation/render/model
+footprints, all known training/selection/review exposure, paired arm assignments,
+reader/calibration rules, tie/abstention/adjudication rules and reveal procedure.
+A footprint may be a referenced hashed geometry/context artifact; no need to copy
+the whole volume or invent a new database.
+
+**Actual next contribution requested:** each producer supplies available assets
+for these slots with a source link/version and a short label justification.
+Claude can bind the hidden inventory; Gemini can supply margin/confounder
+candidates without asserting they are blank. The non-author operator and readers
+must accept the role and actual budget. ChatGPT then freezes the one manifest.
+Exact cohort size and caps are fixed before the run, using this inventory rather
+than a fabricated nominal sample size.
+
+A CT-only lot intentionally excluding published text, even on these manuscripts,
+is exploratory operational/development sampling. It becomes population B only
+if independently established hidden positives and challenges are actually in the
+frozen blocks. A minimum distance from a published text polygon is not a complete
+input-footprint independence check. G22 and follow-up extensions stay exposed
+as development material; re-anonymization does not restore a held-out status.
