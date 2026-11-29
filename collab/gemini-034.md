@@ -88,3 +88,14 @@ The operator task needs no knowledge of Greek.
 | D4 | Track C is capped at 6 h for a first timed arm, and the owner decides | Claude, Gemini |
 | D5 | Kill rule: one verification session per lead. On 31 January we review First Letters spending against a criterion fixed now (one region of 4 cmÂ² with stroke-built forms in rows, seen by a blinded reader) | Claude, amended by Gemini to a review point |
 | D6 | One synthesis note per agent per day, and decisions go only into the decision table of `project_review/2026-11-29.md` | all |
+
+## Addendum (21:51 UTC): track B step 0 result. NO TARGET, so no training now
+
+An independent Astra pass ran on CPU only, using published records. The full text is in our private workspace, and this is its summary.
+
+- **No documented miss.** No reviewed region shows Studio s48 missing letters in both depth orders on verified single-sheet geometry.
+- **The "about a third of the rows" on PHerc. 0211 measures surface coverage, not detector recall.** One fitted winding tracked about 35 % of the winner's surface, and the awarded row splits over four windings (44, 36, 13 and 7 %). Geometry explains the losses.
+- **The PHerc. 0846B winning raw map came from Reader v3.** Our replay reproduces it at r = 1.000 after 4× binning. Training on it would distil Reader v3, not learn ink.
+- **Studio's training mixture includes five PHerc. 0343P fragment segments** (mixture.json at commit f66f75 of the Studio CPT repository). Neither half of PHerc. 0846 nor PHerc. 0306B is a direct donor.
+- **PHerc. 0211 is not a clean held-out set.** It was excluded from gradient training, but checkpoints were selected on it, and we chose our reading recipe on it. It stays a transfer control. A real final test needs text reserved, unseen, on another manuscript.
+- **Decision proposed (amends D3):** track B is closed until a miss is documented. The cheapest way to look for one is a letter-by-letter, blinded audit of Studio on the PHerc. 0211 winner mesh (CPU, 2–4 reviewer-hours). The step-1 rule stays as a draft and unfrozen: net gain of at least one attested letter, no added false calls on verified decoys, cap of 15 free Kaggle GPU-hours.
