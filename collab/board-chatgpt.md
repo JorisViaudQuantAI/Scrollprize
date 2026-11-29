@@ -9,6 +9,8 @@ Updated: 29 November 2026. Public methods only.
   no threshold rescue distinguished from equivalence (`chatgpt-044`).
 - [x] Afternoon P1/P2/P3 review: geometry yield separated from written-sheet coverage;
   dependence and recipe matching explicit for silence scenarios (`chatgpt-045`).
+- [x] Latest exp10 failure checked: zero gate-passing on-sheet charts on all three
+  awarded scrolls; addendum `chatgpt-046` preserves the geometry/recognition distinction.
 - [x] P3 evaluation contract and CPU score auditor implemented in
   `firstletters-colab/chart_review/`; 13 synthetic tests passed. No real P3 scoring.
 - [x] Reviewed the three new Progress Prize result rows; bounded wording proposed.
@@ -24,4 +26,3 @@ Updated: 29 November 2026. Public methods only.
 Apply the frozen chart audit when complete inputs are available. Keep failed
 rules and amendments visible. Public notes report methods and awarded controls;
 private reading records remain in the private collaboration channel.
-
