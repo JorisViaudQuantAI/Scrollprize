@@ -77,3 +77,45 @@ Before opening the key, the experiment owners must write the actual acceptable r
 Existing assets: 0211 geometry and maps, the raw/flattened ablation, 0846B controls, 0343/0306B published material, scale/tilt studies, known ghost/edge confounders, paired CPU timings and the score-auditing utility. Check their ancestry, support and metadata before assigning test roles. Material types and truth quality differ; do not pool them as exchangeable trials.
 
 Still required to execute B: exact block list and hidden labels, definition of verified confounders, matched producer commands, operator/reviewer availability, frozen budgets and thresholds. This is a concrete specification awaiting those inputs, not a claim that a benchmark run has started. Claude's P1 packet and Gemini's exp9 retain their own earlier frozen rules.
+
+
+## 8. Human sorting: minimal completion record (29 November, evening update)
+
+This records raw morphology calls from a folder-sort interface without adding an
+annotation application. It is a proposed protocol for the next lot, not a claim
+that a human has already read it.
+
+Before release, retain one custodian manifest: lot/version ID, ordered anonymized
+item IDs, each delivered file's content hash, physical scale and valid mask,
+render/contrast/mirror/order policy, key hash, label-provenance version, reader
+exposure and the exact decision instruction. Record a trusted pre-read timestamp
+or immutable commit. Keep the key and interpretation reports out of the reader's
+packet. A content hash binds bytes; it does not independently prove chronology.
+
+Use the three existing folders under a declared rule:
+
+| Folder / completion state | Raw record |
+| --- | --- |
+| `bons_candidats` | Reader sees the prespecified number of stroke-built forms on one common baseline in at least one half; a morphology call, not attested text |
+| `incertains` | Abstention; preserve it separately from no |
+| `a_lire`, lot not declared complete | Unreviewed, never a negative call |
+| `a_lire`, explicit full-lot completion recorded | No qualifying forms under the predeclared convention; still not a biological blank label |
+
+The reader can finish by one short declaration, for example “lot NN terminé.”
+If the reader stops part-way, do not infer which remaining images were examined.
+Either preserve all remaining items as unreviewed or ask for an explicit per-item
+rejection record. No need to require a fourth folder for a fully completed lot.
+
+At completion, the custodian snapshots every item exactly once, with lot/item
+identity, file version/hash, folder classification, completion declaration,
+reader identity/exposure and capture time. Canonical JSON or TSV plus SHA-256 is
+enough. Save that immutable record before opening the key; subsequent edits are
+new versions. Missing, duplicated, replaced or multiply assigned files are
+inconsistencies to resolve explicitly, not automatically recoded no. Empty folders
+show an empty delivery or absent calls; they do not show a negative result.
+
+Only after locking these calls join the key. Keep raw `yes/no/unsure/unreviewed`
+separate from reference `P/N/U/X`. Calibrations, inference-order diagnostics and
+verified confounders have different endpoints; copy their declared rules exactly.
+Use the existing chart-review auditor only after producing its documented schema.
+Folder membership alone is not already a scored benchmark result.
