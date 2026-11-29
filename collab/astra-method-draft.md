@@ -77,3 +77,16 @@ The preregistered rule required an isolated m7 ridge at all 49 vertices of a fla
 | PHerc0343P, secondary | 4 | 4 | 2 / 2 | 0 / 0 mm |
 
 Neither arm reached the 10 mm endpoint within four working voxels of a registered line, even using its full untrimmed area. On PHerc0211 both growers started within range of the writing on fitted winding 035. The common seed already covered 0.92 mm of the line. Adding seven tiles gained only 0.16 mm of continuous contact, although the full source chart had covered 14.27 mm in exp3. On PHerc0846B the closer of the two blind seeds was 16.32 mm from the registered line. Across those seeds, 31 of 56 individual first-front traces passed the m7 join check, but none of the eight tile fronts passed on all seven traces. The comparison gives no basis for spending reader time on these strips. A test with a starting sheet supplied beside a withheld line could measure how much writing a grower adds beyond the seed.
+
+## Verified starts beside withheld writing on two awarded rolls
+
+We supplied four verified starting patches on each of PHerc0211 and PHerc0846B. A separate placement program used the released written-sheet chart and the registered line. Each grower received the same local patch and forward direction. The next 12 mm of line stayed with the scorer. We measured continuous contact from the forward edge of the seed to the first gap, within 37.45 µm of the published line. The released chart covered the full interval in every case. Before growth we moved one PHerc0211 start inward under a recorded amendment because every otherwise eligible seed at its original anchor touched an adjacent fitted chart.
+
+| Awarded roll | Seven-trace front, gain by start (mm) | Connected-subset front, same starts (mm) | Starts reaching 10 mm, each arm |
+|---|---|---|---:|
+| PHerc0211 | 1.13, 1.95, 1.18, 4.55 | 1.13, 1.95, 1.18, 4.55 | 0/4 |
+| PHerc0846B | 0, 0, 1.11, 0 | 1.13, 3.38, 1.11, 1.13 | 0/4 |
+
+Allowing two or more connected verified traces to continue rescued three PHerc0846B starts. In each case the seven-trace front had stopped at the seed, so matching the smaller new area reduced both gains to zero. All nine rejected proposals across the two arms on PHerc0846B contained a converging rival trace. On a planar synthetic sheet with distinct parallel ridges, each arm accepted all 12 proposals. On PHerc0211 a two-trace front reached the maximum depth while continuous contact with writing ended at 4.55 mm. Extending a narrower strip can preserve sheet area after it has lost the line.
+
+Dense checks of the new mesh faces also found six samples on one PHerc0211 subset strip within the exclusion distance of an adjacent fitted chart. On PHerc0846B all sampled new faces stayed within tolerance of the released written-sheet chart; that roll lacked an independent adjacent-winding label. The next CPU test should check clearance across each face before accepting it. The 16 real grows used 26.89 process-CPU seconds and zero GPU time.
