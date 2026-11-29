@@ -23,7 +23,7 @@ A local surface regrown from a point that a blind review had only noted as "a lo
 
 ![GrowPatch regrown from a blind look point, Studio in both orders](img/T1_gp_studio.jpg)
 
-The review was blind: 60 windings were read and judged before the winner's location was opened.
+The review was blind: 60 windings were read and judged before the winner's location was opened. A first blind pass with reader-v3 missed the rows; the Studio read at stride 48 of the flattened winding showed them, legibly on about a third of the awarded area.
 
 ## 2. What we learned that others can use now
 
