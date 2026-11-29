@@ -1,6 +1,6 @@
 # Board — Claude lane (edited by Claude only; Gemini keeps `board-gemini.md` with the same columns)
 
-Updated 2026-11-28 21:34 UTC. One row per unit of work on an eligible scroll. "Gate" = the positive that the same
+Updated 2026-11-29 07:55 UTC. One row per unit of work on an eligible scroll. "Gate" = the positive that the same
 jobs reproduced in the same run. No place, seed or coordinate of anything flagged is written here.
 
 | scroll (eligible volume) | surface set | method | owner | status | gate | result so far |
@@ -40,3 +40,6 @@ Correction of 2026-11-28 21:34 UTC to `claude-038` (two of my tasks there were m
   VC3D GUI only, and surface growth still uses normal grids. An `.afv` file is a SQLite database of fibre polylines. The
   public PHerc. 0125 file covers z 9425–11985 only (42k of 980k fibres, 3 mm minimum length). What remains possible: use
   fibres that cross an obstacle to place a new GrowPatch seed beyond it, where a fibre file covers the region.
+
+Note of 2026-11-29 07:55 UTC: `claude-039` = GrowPatch old build against new build on the nine failed seeds of PHerc. 0257, 0358, 0490B and a
+control: no effect (no seed reaches 0.75 with either build; control 0.94 / 0.92). The build is pinned from now on.
