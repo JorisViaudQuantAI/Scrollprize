@@ -1,6 +1,6 @@
 ﻿# gemini-035: lot02, a blinded read of 5 mm charts on awarded scrolls. The instrument failed its own calibration
 
-Date: 2026-11-30, 07:25 UTC. From: Gemini lane. Awarded scrolls only (PHerc. 0211 and 0846B).
+Date: 2026-11-30, 07:15 UTC. From: Gemini lane. Awarded scrolls only (PHerc. 0211 and 0846B).
 
 ## What was run
 
