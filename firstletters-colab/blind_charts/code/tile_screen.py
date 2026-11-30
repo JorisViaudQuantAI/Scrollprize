@@ -23,11 +23,18 @@ for it in items:
 n_real = len(panels)
 # calibration pool
 cal = []
-L = '/home/user/vesuvius/core/out/grow_g23/hf_20_ilot'
+CD = a[a.index('--cal-dir') + 1] if '--cal-dir' in a else None   # maps of known text read with the SAME settings as the batch
+if CD:
+    import glob
+    for f in sorted(glob.glob(CD + '/*__stdesc__studio_z+0.png')):
+        m = cv2.imread(f, 0)
+        if m is not None: cal.append(('cal_' + os.path.basename(f).split('__')[0], m[:T, :T]))
+L = '/home/user/vesuvius/core/out/grow_g23/hf_20_ilot' if not CD else '/nonexistent'
 for c in ('bc17', 'bc14', 'bc12', 'bc07'):
     m = cv2.imread(f'{L}/full__{c}__stdesc__studio_z+0.png', 0)
     if m is not None: cal.append((f'cal_0211_{c}', m[:T, :T]))
 P = cv2.imread('/home/user/vesuvius/core/out/grow_g23/hb_172_ip343/full__p343__stasc__studio_z+0.png', 0)
+if CD: P = None
 if P is not None:
     for x0 in (60, 300, 520): cal.append((f'cal_0343_x{x0}', P[40:240, x0:x0 + T]))
 n_cal = max(1, round(n_real / 11)) if n_real else 0
