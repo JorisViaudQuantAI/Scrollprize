@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Bounded FP32 Reader-v3 inference on native rendered CT, same 17 planes both ways.
+"""Bounded FP32 Reader-v3/v4 inference on native CT, same 17 planes both ways.
 
 Uses the installed, source-recorded Villa config/checkpoint/model/normalization
 implementation. Defaults reproduce the fixed 384 patch / 192 stride / floored
@@ -20,6 +20,14 @@ import numpy as np
 from PIL import Image
 
 CHECKPOINT_SHA256 = 'ea405417450abd8ace1b8ff79ebce3adb646c5e48ab95da46844d77efe984d8a'
+CHECKPOINTS = {
+    'reader-v3': {'sha256': CHECKPOINT_SHA256,
+                  'repository': 'domenicor046/reader-v3',
+                  'revision': 'aee1d64bced4eb35546348f3d276b9e2a0b99c46'},
+    'reader-v4': {'sha256': 'd3bf96b910916d0a9653aaaf11d6033cbc17b3db32c0130a56084917fab8fecb',
+                  'repository': 'domenicor046/reader-v4',
+                  'revision': '56c942feb458384fc0c7848934f67f3c6d393aaf'},
+}
 VILLA_REVISION = 'b29f310957c7b29e7d332f9876e0e487819cfaa3'
 PATCH, STRIDE = 384, 192
 REPO = Path(__file__).resolve().parents[2]
@@ -28,6 +36,30 @@ REPO = Path(__file__).resolve().parents[2]
 def sha(path):
     with Path(path).open('rb') as f:
         return hashlib.file_digest(f, 'sha256').hexdigest()
+
+
+def validate_checkpoint(path, model_id):
+    if model_id not in CHECKPOINTS:
+        raise ValueError('Unknown model identity: ' + str(model_id))
+    expected = CHECKPOINTS[model_id]
+    if sha(path) != expected['sha256']:
+        raise ValueError(model_id + ' checkpoint SHA256 mismatch')
+    return expected
+
+
+def inference_config_mapping(authored, model_id):
+    """Adapt V4's training-only loss metadata to the pinned inference parser.
+
+    The b29 parser predates BrierNNPULoss. The pinned make_model reads model and
+    target config, never the loss. Omit only this unused training description;
+    preserve every input, model, target and weight field, and record the omission.
+    The caller must validate the exact checkpoint hash before using this adapter.
+    """
+    mapping = dict(authored)
+    omitted = {}
+    if model_id == 'reader-v4' and 'loss' in mapping:
+        omitted['loss'] = mapping.pop('loss')
+    return mapping, omitted
 
 
 def positions(length, patch=PATCH, stride=STRIDE):
@@ -132,8 +164,8 @@ def run(args):
                 windows.append({'xywh': [x, y, w, h], 'padded_to_hw': [PATCH, PATCH]})
     if not windows or 2 * len(windows) > args.max_forwards:
         raise ValueError(f'Planned {2*len(windows)} forwards exceeds local limit {args.max_forwards}, or no supported window')
-    if sha(args.checkpoint) != CHECKPOINT_SHA256:
-        raise ValueError('Reader-v3 checkpoint SHA256 mismatch')
+    model_id = getattr(args, 'model', 'reader-v3')
+    checkpoint = validate_checkpoint(args.checkpoint, model_id)
     acquisition_path = args.vendor_root / 'ACQUISITION.json'
     acquisition = json.loads(acquisition_path.read_text())
     if acquisition.get('revision') != VILLA_REVISION:
@@ -159,9 +191,13 @@ def run(args):
         path = Path(importlib.import_module(name).__file__)
         module_sources[name] = {'path': str(path), 'sha256': sha(path)}
     payload = load_checkpoint(args.checkpoint)
-    cfg = InkConfig.from_mapping(payload['config'])
+    inference_mapping, omitted_training_metadata = inference_config_mapping(payload['config'], model_id)
+    cfg = InkConfig.from_mapping(inference_mapping)
     if cfg.data.mode != 'flat' or tuple(cfg.model.crop_size) != (17, 384, 384):
         raise ValueError('Unexpected model input contract')
+    norm = cfg.data.normalization
+    if norm.mode != 'robust_mad' or norm.percentile_lower != 1.0 or norm.percentile_upper != 99.0:
+        raise ValueError('Checkpoint normalization differs from the fixed inference recipe')
     selected_weights, state = select_inference_weights(payload)
     model = make_model(cfg).eval().cpu()
     if all(k.startswith('module.') for k in state):
@@ -175,7 +211,12 @@ def run(args):
     weight = torch.clamp(weight, min=.001).numpy()
     out.mkdir(parents=True)
     receipt = {'schema': 'scrollprize.reader-cpu-native.v1', 'completed': False, 'pid': os.getpid(),
-               'reader_checkpoint_sha256': CHECKPOINT_SHA256, 'selected_weights': selected_weights,
+               'model_id': model_id, 'checkpoint_source': checkpoint,
+               'reader_checkpoint_sha256': checkpoint['sha256'], 'selected_weights': selected_weights,
+               'model_parameter_count': sum(p.numel() for p in model.parameters()),
+               'inference_parser_omitted_training_metadata': omitted_training_metadata,
+               'checkpoint_normalization': {'mode': norm.mode, 'percentile_lower': norm.percentile_lower,
+                                            'percentile_upper': norm.percentile_upper},
                'reference_villa_revision': VILLA_REVISION, 'actual_imported_sources': module_sources,
                'runtime_acquisition_sha256': sha(acquisition_path),
                'runtime_namespace_stubs': acquisition.get('namespace_stub_only', []),
@@ -246,6 +287,8 @@ if __name__ == '__main__':
     ap.add_argument('--volume-id', required=True)
     ap.add_argument('--voxel-um', type=float, required=True)
     ap.add_argument('--checkpoint', type=Path, required=True)
+    ap.add_argument('--model', choices=sorted(CHECKPOINTS), default='reader-v3',
+                    help='Explicit identity checked against the pinned checkpoint hash')
     ap.add_argument('--vendor-root', type=Path, required=True, help='Pinned Villa vesuvius/src directory')
     ap.add_argument('--output', type=Path, required=True)
     ap.add_argument('--threads', type=int, default=2)
