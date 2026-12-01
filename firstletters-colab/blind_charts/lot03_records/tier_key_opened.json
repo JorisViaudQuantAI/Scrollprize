@@ -1,0 +1,224 @@
+{
+ "rule": "make_lot03.py : freeze the chart selection of lot03 (owner-blind reading lot, awarded PHerc0211 only).\nRule (written 29 Nov 2026 before any render; PRIVATE scorer output is read here, so this script is the custodian's):\n P  = every blind chart whose median distance to the award mesh is <= 4 voxels and whose share within 4 voxels is >= 0.70\n      (gate ignored), at most 8, ordered by chart id;\n U  = 9 charts drawn (seed 20261130) among relaxed-gate PASS charts that are not within 30 voxels (median) of the award\n      mesh or do not overlap it, at most 3 per line;\n X  = 3 cross-cut squares (1 cm2, plane spanned by the radial and the axial direction, so that it cuts through the\n      sheets instead of following one), on the first three lines that supplied a U chart, centred at the median crossing radius.\nOutput: PHerc0211_lot03.tgz (folders PHerc0211/c01..cNN in seeded random order), KEY_lot03_PRIVATE.json, sha256.",
+ "seed": 20261130,
+ "n": 20,
+ "counts": {
+  "P": 8,
+  "U": 9,
+  "X": 3
+ },
+ "items": [
+  {
+   "tier": "X",
+   "chart_id": "xcut_z8000_t240",
+   "line": "z8000_t240",
+   "dir": "lot03/xcut_z8000_t240",
+   "radius_vox": 547.5,
+   "lot_chart": "c01"
+  },
+  {
+   "tier": "U",
+   "chart_id": "c2e7fa17fdb9",
+   "line": "z8500_t210",
+   "dir": "blind211_full/z8500_t210/c2e7fa17fdb9",
+   "radius_vox": "595.25",
+   "gate_v1_relaxed1pct": "PASS",
+   "d_med_abs_vox": "145.61",
+   "within4_share": "0.000",
+   "lot_chart": "c02"
+  },
+  {
+   "tier": "P",
+   "chart_id": "c1d931655466",
+   "line": "z8737_t120",
+   "dir": "blind211_full/z8737_t120/c1d931655466",
+   "radius_vox": "389.5",
+   "gate_v1_relaxed1pct": "PASS",
+   "d_med_abs_vox": "1.63",
+   "within4_share": "0.846",
+   "lot_chart": "c03"
+  },
+  {
+   "tier": "U",
+   "chart_id": "651630b44376",
+   "line": "z8737_t120",
+   "dir": "blind211_full/z8737_t120/651630b44376",
+   "radius_vox": "440.0",
+   "gate_v1_relaxed1pct": "PASS",
+   "d_med_abs_vox": "43.95",
+   "within4_share": "0.000",
+   "lot_chart": "c04"
+  },
+  {
+   "tier": "U",
+   "chart_id": "e030428f99f5",
+   "line": "z7766_t0",
+   "dir": "blind211_full/z7766_t0/e030428f99f5",
+   "radius_vox": "577.25",
+   "gate_v1_relaxed1pct": "PASS",
+   "d_med_abs_vox": "64.49",
+   "within4_share": "0.000",
+   "lot_chart": "c05"
+  },
+  {
+   "tier": "P",
+   "chart_id": "338a8bd4df82",
+   "line": "z9000_t330",
+   "dir": "blind211_full/z9000_t330/338a8bd4df82",
+   "radius_vox": "449.75",
+   "gate_v1_relaxed1pct": "FAIL",
+   "d_med_abs_vox": "1.19",
+   "within4_share": "0.919",
+   "lot_chart": "c06"
+  },
+  {
+   "tier": "P",
+   "chart_id": "c8a2f5887b07",
+   "line": "z7766_t0",
+   "dir": "blind211_full/z7766_t0/c8a2f5887b07",
+   "radius_vox": "490.25",
+   "gate_v1_relaxed1pct": "PASS",
+   "d_med_abs_vox": "1.19",
+   "within4_share": "0.862",
+   "lot_chart": "c07"
+  },
+  {
+   "tier": "X",
+   "chart_id": "xcut_z8737_t120",
+   "line": "z8737_t120",
+   "dir": "lot03/xcut_z8737_t120",
+   "radius_vox": 488.5,
+   "lot_chart": "c08"
+  },
+  {
+   "tier": "U",
+   "chart_id": "f97ee25fbd2c",
+   "line": "z8000_t240",
+   "dir": "blind211_full/z8000_t240/f97ee25fbd2c",
+   "radius_vox": "730.5",
+   "gate_v1_relaxed1pct": "PASS",
+   "d_med_abs_vox": "336.10",
+   "within4_share": "0.000",
+   "lot_chart": "c09"
+  },
+  {
+   "tier": "P",
+   "chart_id": "19c53e004a7b",
+   "line": "z8250_t300",
+   "dir": "blind211_full/z8250_t300/19c53e004a7b",
+   "radius_vox": "428.0",
+   "gate_v1_relaxed1pct": "FAIL",
+   "d_med_abs_vox": "0.89",
+   "within4_share": "0.983",
+   "lot_chart": "c10"
+  },
+  {
+   "tier": "U",
+   "chart_id": "5ce71cac23bb",
+   "line": "z8500_t210",
+   "dir": "blind211_full/z8500_t210/5ce71cac23bb",
+   "radius_vox": "653.25",
+   "gate_v1_relaxed1pct": "PASS",
+   "d_med_abs_vox": "192.32",
+   "within4_share": "0.000",
+   "lot_chart": "c11"
+  },
+  {
+   "tier": "P",
+   "chart_id": "554c08684d1f",
+   "line": "z9000_t330",
+   "dir": "blind211_full/z9000_t330/554c08684d1f",
+   "radius_vox": "463.25",
+   "gate_v1_relaxed1pct": "FAIL",
+   "d_med_abs_vox": "1.37",
+   "within4_share": "0.898",
+   "lot_chart": "c12"
+  },
+  {
+   "tier": "U",
+   "chart_id": "99da690e78cc",
+   "line": "z8500_t210",
+   "dir": "blind211_full/z8500_t210/99da690e78cc",
+   "radius_vox": "510.25",
+   "gate_v1_relaxed1pct": "PASS",
+   "d_med_abs_vox": "60.14",
+   "within4_share": "0.000",
+   "lot_chart": "c13"
+  },
+  {
+   "tier": "P",
+   "chart_id": "949c7d3646a8",
+   "line": "z8000_t240",
+   "dir": "blind211_full/z8000_t240/949c7d3646a8",
+   "radius_vox": "371.25",
+   "gate_v1_relaxed1pct": "FAIL",
+   "d_med_abs_vox": "1.01",
+   "within4_share": "0.986",
+   "lot_chart": "c14"
+  },
+  {
+   "tier": "U",
+   "chart_id": "06a84698c89b",
+   "line": "z8737_t120",
+   "dir": "blind211_full/z8737_t120/06a84698c89b",
+   "radius_vox": "824.5",
+   "gate_v1_relaxed1pct": "PASS",
+   "d_med_abs_vox": "390.27",
+   "within4_share": "0.000",
+   "lot_chart": "c15"
+  },
+  {
+   "tier": "P",
+   "chart_id": "434d5505f058",
+   "line": "z7766_t0",
+   "dir": "blind211_full/z7766_t0/434d5505f058",
+   "radius_vox": "466.75",
+   "gate_v1_relaxed1pct": "FAIL",
+   "d_med_abs_vox": "0.91",
+   "within4_share": "0.871",
+   "lot_chart": "c16"
+  },
+  {
+   "tier": "P",
+   "chart_id": "c772eaee85eb",
+   "line": "z8500_t210",
+   "dir": "blind211_full/z8500_t210/c772eaee85eb",
+   "radius_vox": "428.0",
+   "gate_v1_relaxed1pct": "FAIL",
+   "d_med_abs_vox": "0.90",
+   "within4_share": "0.983",
+   "lot_chart": "c17"
+  },
+  {
+   "tier": "U",
+   "chart_id": "2026828eb8e0",
+   "line": "z8737_t120",
+   "dir": "blind211_full/z8737_t120/2026828eb8e0",
+   "radius_vox": "346.25",
+   "gate_v1_relaxed1pct": "PASS",
+   "d_med_abs_vox": "38.68",
+   "within4_share": "0.000",
+   "lot_chart": "c18"
+  },
+  {
+   "tier": "U",
+   "chart_id": "be3643176542",
+   "line": "z8000_t240",
+   "dir": "blind211_full/z8000_t240/be3643176542",
+   "radius_vox": "883.75",
+   "gate_v1_relaxed1pct": "PASS",
+   "d_med_abs_vox": "480.69",
+   "within4_share": "0.000",
+   "lot_chart": "c19"
+  },
+  {
+   "tier": "X",
+   "chart_id": "xcut_z8500_t210",
+   "line": "z8500_t210",
+   "dir": "lot03/xcut_z8500_t210",
+   "radius_vox": 702.5,
+   "lot_chart": "c20"
+  }
+ ],
+ "archive_sha256": "917844780aa75b9453013a93b4c5fd527066737015e0e53ad5f3045646c2a62f"
+}

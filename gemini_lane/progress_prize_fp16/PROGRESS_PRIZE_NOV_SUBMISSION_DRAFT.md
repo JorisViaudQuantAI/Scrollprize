@@ -40,8 +40,9 @@ there only in slow, memory-hungry fp32.
   **4.4× to 29.2× smaller**, at the same peak memory and a similar speed.
 - Colab L4 (cc 8.9), 41 × 1024 × 1024 PHerc. 0306B crop, against GPU fp32: fp16 max |Δp| 0.0031, bf16 0.035, at
   the same speed and memory (measured with our packaged CLI, same code path). On both Ada GPUs bf16 is about ten
-  times further from fp32 than fp16; our CLI now uses fp16 for `auto` on every CUDA GPU, and the Studio PR offers
-  the same change upstream.
+  times further from fp32 than fp16. Our packaged CLI uses fp16 for `auto` on every CUDA GPU. The checked-in
+  upstream patch instead keeps bf16 for compute capability ≥ 8.0 and selects fp16 below 8.0; using fp16 for
+  every CUDA GPU is a proposal in `PR_STUDIO_DRAFT.md`, not an implemented change in that patch.
 
 **Hecate (9.6 µm checkpoint, T4), fp16 vs the fp32 default:** 3.0× faster end to end (41.2 s vs 123.6 s), output
 within one uint8 level of fp32 (mean 0.047, r 0.99999). bf16 is slower than fp32 on a T4 (228.6 s).
@@ -94,6 +95,8 @@ python gemini_lane/progress_prize_fp16/verify_upstream_gpu_burst.py \
 - [x] Patches re-checked with `git apply --check` and blob hashes against fresh upstream clones (Studio `bf66f753`,
       Hecate `9cb86e50` and `refs/pr/3` @ `f4386b19`).
 - [ ] Studio upstream tests green on Linux (4 tests fail on Windows before and after the patch).
+- [ ] Decide and align the upstream Studio `auto` policy across patch, tests and submission text before posting;
+      currently the patch preserves bf16 on compute capability ≥ 8.0.
 - [ ] Both pull requests posted with owner approval; links filled in above.
 - [ ] Confirm with the rules page that this entry is bundled correctly with the November Villa submission (the
       rules ask for small related contributions to be bundled and discourage standalone audit tools; the burst
